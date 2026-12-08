@@ -1,5 +1,9 @@
 {{define "content"}}
-<a href="/logout">Выйти из аккаунта</a>
+<div class="buttons">
+  <a href="/expenses/export">Скачать CSV</a>
+  <a href="/logout">Выйти из аккаунта</a>
+</div>
+
 
 <form method="GET" action="/expenses">
   <label>Категория
